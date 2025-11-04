@@ -1,0 +1,8 @@
+======================== Git Commands =========================
+1. dir  // proide exits all folders
+2. cd   // this is use for change folder 
+3. mkdir   // this is for create folder
+1. npx mix watch   // this is use for laravel code mix with shopify code files
+2. git add .  // this is use for add new change on git which you are add or write through code edtior 
+3. git commit -m "Added theme files"  // this is use for write message which your are add now on git . (this command after git add . command use.)
+4. git push origin main // this is use push the code on git repo.
