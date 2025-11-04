@@ -6,3 +6,33 @@
 2. git add .  // this is use for add new change on git which you are add or write through code edtior 
 3. git commit -m "Added theme files"  // this is use for write message which your are add now on git . (this command after git add . command use.)
 4. git push origin main // this is use push the code on git repo.
+
+//======================== Google AI Provide Commands ======================
+Initialization and Cloning:
+git init: Initializes a new Git repository in the current directory.
+git clone <repository_url>: Creates a local copy of a remote repository.
+Staging and Committing:
+git add <filename>: Adds a specific file to the staging area.
+git add .: Adds all changes in the current directory to the staging area.
+git commit -m "<message>": Records the staged changes as a new commit with a descriptive message.
+Branching and Merging:
+git branch: Lists all local branches.
+git branch <new_branch_name>: Creates a new local branch.
+git checkout <branch_name>: Switches to a different branch.
+git checkout -b <new_branch_name>: Creates a new branch and switches to it. 
+git merge <branch_to_merge>: Merges changes from a specified branch into the current branch.
+Remote Operations:
+git remote add <remote_name> <remote_url>: Connects a local repository to a remote repository.
+git push <remote_name> <branch_name>: Uploads local commits to a remote repository.
+git pull <remote_name> <branch_name>: Fetches and merges changes from a remote repository into the current branch.
+Inspecting History and Status:
+git status: Shows the current state of the working directory and staging area.
+git log: Displays the commit history.
+Undoing Changes:
+git restore <filename>: Discards changes in the working directory for a specific file.
+git reset --hard <commit_hash>: Resets the current branch to a specific commit, discarding all subsequent changes.
+git revert <commit_hash>: Creates a new commit that undoes the changes introduced by a previous commit.
+Stashing:
+git stash save "<message>": Temporarily saves changes in the working directory and staging area, allowing you to switch contexts.
+git stash pop: Applies the most recently stashed changes and removes them from the stash list.
+git stash list: Lists all stashed changesets.
