@@ -7,6 +7,11 @@
 3. git commit -m "Added theme files"  // this is use for write message which your are add now on git . (this command after git add . command use.)
 4. git push origin main // this is use push the code on git repo.
 
+//======================== config command ======================
+git config --global user.name "bashudhimanekrocx-collabt"
+git config --global user.email "bashudhimanekrocxt@gmail.com"
+//======================== config command ======================
+
 //======================== Google AI Provide Commands ======================
 Initialization and Cloning:
 git init: Initializes a new Git repository in the current directory.
